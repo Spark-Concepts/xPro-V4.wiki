@@ -4,6 +4,8 @@
 
 This wiki is the CNC xPRO user manual and hook-up guide. We (Spark Concepts) maintain it, but it's an open wiki. If you want to post wiki-type stuff, feel free to do it here. Please let us know via a [github Issue](https://github.com/Spark-Concepts/xPRO/issues/new) if it's anything major. Github Issues are good for requested changes and discussions.
 
+viewof nbr_particles = slider({min: 1, max: 100, value: 42, description: "Number of balls"})
+
 The wiki has info for the current version of the CNC xPRO (100% GRBL compatible & comes pre-loaded with GRBL version 1.1g)
 ![Version 4.0 of the xPRO board](https://github.com/Spark-Concepts/xPRO/blob/master/wiki/xProV3_B.jpg)
 
