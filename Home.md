@@ -5,7 +5,7 @@
 This wiki is the CNC xPRO user manual and hook-up guide. We (Spark Concepts) maintain it, but it's an open wiki. If you want to post wiki-type stuff, feel free to do it here. Please let us know via a [github Issue](https://github.com/Spark-Concepts/xPRO/issues/new) if it's anything major. Github Issues are good for requested changes and discussions.
 
 The wiki has info for the current version of the CNC xPRO (100% GRBL compatible & comes pre-loaded with GRBL version 1.1g)
-! [Version 4.0 of the xPRO board](https://github.com/Spark-Concepts/xPRO/blob/master/wiki/xProV3_B.jpg)
+![Version 4.0 of the xPRO board](https://github.com/Spark-Concepts/xPRO/blob/master/wiki/xProV3_B.jpg)
 
 For general support use the [Spark-Concepts Forums](http://www.spark-concepts.com/forums/)
 . The forum is for projects and general questions about how to setup and use xPRO. Sometimes the questions end up in the [Openbuilds Discussions](http://www.openbuilds.com/threads/cnc-xpro-driver.487/). Feel free to post github issues as you see fit, but more people read the forums, so if you are looking for help the forum is probably a better choice.
