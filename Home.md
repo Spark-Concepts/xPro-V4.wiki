@@ -1,4 +1,4 @@
-# **Welcome to the CNC xPRO wiki!**
+# **Welcome to the CNC xPRO V4 wiki!**
 
 **Take your CNC router to the next level with Spark Concepts' original [CNC xPRO driver](http://www.spark-concepts.com/cnc-xpro-controller-v3/)**
 
