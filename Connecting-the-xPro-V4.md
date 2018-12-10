@@ -1,29 +1,7 @@
 #### _Quick-Links:_
 
-* [Hookup Guide](https://github.com/Spark-Concepts/xPRO/wiki/2.-Connecting-CNC-xPRO#hookup-guide)
-* [xPro V3 Pinout](https://github.com/Spark-Concepts/xPRO/wiki/2.-Connecting-CNC-xPRO#xpro-v3-pinout)
-* [Connect stepper motors](https://github.com/Spark-Concepts/xPRO/wiki/2.-Connecting-CNC-xPRO#connect-stepper-motors)
-* [Connector Pinouts](https://github.com/Spark-Concepts/xPRO/wiki/2.-Connecting-CNC-xPRO#connector-pinouts)
-* [Setting Motor Current](https://github.com/Spark-Concepts/xPRO/wiki/2.-Connecting-CNC-xPRO#setting-motor-current)
-* [4th Axis](https://github.com/Spark-Concepts/xPRO/wiki/2.-Connecting-CNC-xPRO#4th-axis)
-* [Configure Limit Switches](https://github.com/Spark-Concepts/xPRO/wiki/2.-Connecting-CNC-xPRO#limit-switches--physical-controls)
-* [Connect Physical Controls (start/resume, hold and reset/abort)](https://github.com/Spark-Concepts/xPRO/wiki/2.-Connecting-CNC-xPRO#physical-controls-startresume-hold-and-resetabort)
-* [Output Accessory Functions](https://github.com/Spark-Concepts/xPRO/wiki/2.-Connecting-CNC-xPRO#output-control-functions)
-* [Power Switch (e-stop)](https://github.com/Spark-Concepts/xPRO/wiki/2.-Connecting-CNC-xPRO#power-switch-emergency-stop)
-* [xPro V1 Users Upgrading to Grbl v0.9](https://github.com/Spark-Concepts/xPRO/wiki/2.-Connecting-CNC-xPRO#xpro-v1-users-upgrading-to-grbl-v09)
-* [Grbl v1.1 CNC xPro V3 Pinout](https://github.com/Spark-Concepts/xPRO/blob/master/wiki/xProV3.jpg?raw=true)
-* [Grbl v0.9 CNC xPro Pinout](https://github.com/Spark-Concepts/xPRO/blob/master/wiki/V1%20xPRO%20pinout.pdf?raw=true)
-* [Grbl v0.8 CNC xPro Pinout](https://github.com/Spark-Concepts/xPRO/blob/master/wiki/xPRO%20pinout.pdf?raw=true)
-* [xPro V1 Schematic](https://github.com/Spark-Concepts/xPRO/blob/master/Schematics/V1_CNCxPro_Schematic.pdf?raw=true)
-* [xPro V2 Schematic](https://github.com/Spark-Concepts/xPRO/blob/master/Schematics/V2_CNCxPro_Schematic.pdf?raw=true)
-* [xPro V3 Schematic](https://github.com/Spark-Concepts/xPRO/blob/master/Schematics/3V2_CNCxPro_Schematic.pdf?raw=true)
-* [*Download Universal G-Code Sender](https://github.com/winder/Universal-G-Code-Sender/downloads)
-* [*Configuring GRBL](https://github.com/grbl/grbl/wiki/Configuring-Grbl-v0.9)
-
-_*external links_
-
 # **Hookup Guide**
-## Typical xPro V3 Configuration:
+## Typical xPro V4 Configuration:
 <a href="https://github.com/Spark-Concepts/xPRO/blob/master/wiki/xProV3(back).jpg?raw=true
 "><img src="https://github.com/Spark-Concepts/xPRO/blob/master/wiki/xProV3(back).jpg"></a>
 
