@@ -5,11 +5,9 @@ he CNC xPRO V4 is the culmination of over 5 years of CNC xPRO development. The C
 
 Introduced with the V4 is our new DriverMinder logic -  the V4 constantly monitors the status of each motor driver looking for any fault.  Should a fault occur,  your selected action will be taken, options are:
 
-*Pause - will initiate a system pause allowing you to safely troubleshoot and potentially save your work-piece
-
-*Stop - emergency abort, system stop immediately and reboots 
-
-Play - continue on as if nothing happened (AKA ignore fault).  . Here are some of the main features of the 3v2 hardware.
+* Pause - will initiate a system pause allowing you to safely troubleshoot and potentially save your work-piece
+* Stop - emergency abort, system stop immediately and reboots 
+* Play - continue on as if nothing happened (AKA ignore fault).  . Here are some of the main features of the 3v2 hardware.
 
 * Fully compatible with [ESTLcam](http://estlcam.com/)
 * Integrated motion control system with embedded microcontroller (Atmel ATmega328) 
