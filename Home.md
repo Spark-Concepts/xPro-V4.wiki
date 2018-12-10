@@ -15,7 +15,7 @@ Please come visit / join any or all of the above.
 ### Getting Started and Basic Setup
 * [Hardware Description](https://github.com/Spark-Concepts/xPro-V4/wiki/1.-Hardware-Description)
 * [Connecting the xPRO V4](https://github.com/Spark-Concepts/xPro-V4/wiki/2.-Connecting-the-xPro-V4)
-* [Quick-Start Guide](https://github.com/Spark-Concepts/xPRO/blob/master/CNC%20xPRO%20QUICK%20START%20GUIDE%20V2.pdf?raw=true)
+* [Quick-Start Guide](https://github.com/Spark-Concepts/xPro-V4/blob/master/wiki/xProV4(back).pdf?raw=true)
 * [Mechanical Drawing](https://github.com/Spark-Concepts/xPro-V4/blob/master/Drawings/xPROV4_dimensions.jpg?raw=true)
 * [Troubleshooting](https://github.com/Spark-Concepts/xPRO/wiki/5.-Troubleshooting)
 
