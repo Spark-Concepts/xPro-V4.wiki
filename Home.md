@@ -31,7 +31,7 @@ Please come visit / join any or all of the above.
 * [xPRO Data Sheets](https://github.com/Spark-Concepts/xPRO/tree/master/Datasheets)
 * [Hardware and Mechanical](https://github.com/Spark-Concepts/xPRO/wiki/1.-What-is-CNC-xPRO#hardware-and-other-technical-details)
 * [blueBEE Bluetooth](https://github.com/Spark-Concepts/blueBEE/wiki)
-* [G-Code](http://www.openbuilds.com/threads/g-code.356/)
+* [G-Code](https://www.cnccookbook.com/cnc-programming-g-code/)
 * [Example OX CNC Build](http://www.openbuilds.com/builds/openbuilds-ox-cnc-machine.341/)
 * [Licensing](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
