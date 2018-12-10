@@ -1,13 +1,13 @@
 ![](https://github.com/Spark-Concepts/xPro-V4/blob/master/wiki/xProV4_Top_Bottom_Views-3.jpg)
 ![](https://github.com/Spark-Concepts/xPro-V4/blob/master/wiki/xProV4_Bottom_Views.jpg)
 
-he CNC xPRO V4 is the culmination of over 5 years of CNC xPRO development. The CNC xPRO V3 Controller is an all-in-one multi axis CNC controller. It is a specifically designed for CNC applications and pre-loaded with the latest stable version of GRBL. The CNC xPRO is equipped with 4 DRV8825 motor drivers; allowing for dual motor configurations on the X,Y, or Z axis. The V4 board also features isolated digital and analog power buses to greatly reduced noise and false triggers.    
+The CNC xPRO V4 Controller is an all-in-one multi axis CNC controller. It is a specifically designed for CNC applications and pre-loaded with the latest stable version of GRBL. The CNC xPRO is equipped with 4 DRV8825 motor drivers; allowing for dual motor configurations on the X,Y, or Z axis. The V4 board also features isolated digital and analog power buses to greatly reduced noise and false triggers.    
 
 Introduced with the V4 is our new DriverMinder logic - the V4 constantly monitors the status of each motor driver. Should a fault occur, your selected action will be taken, options are:
 
-* Pause - will initiate a system pause allowing you to safely troubleshoot and potentially save your work-piece
-* Stop - emergency abort, system stop immediately and reboots 
-* Play - continue on as if nothing happened (AKA ignore fault).  . Here are some of the main features of the 3v2 hardware.
+** Pause - will initiate a system pause allowing you to safely troubleshoot and potentially save your work-piece
+** Stop - emergency abort, system stop immediately and reboots 
+** Play - continue on as if nothing happened (AKA ignore fault).  . Here are some of the main features of the 3v2 hardware.
 
 * Fully compatible with [ESTLcam](http://estlcam.com/)
 * Integrated motion control system with embedded microcontroller (Atmel ATmega328) 
