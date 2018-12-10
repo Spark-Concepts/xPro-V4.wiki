@@ -46,16 +46,16 @@ Introduced with the V4 is our new DriverMinder logic - the V4 constantly monitor
 
 # Software:
 
-The CNC xPRO is designed to run the opensource gcode interpreter GRBL, ESTLcam control software, or can be programmed with Arduino or AVR studio.  The xPRO comes pre-flashed with GRBL so all you need to do is wire up your motors! 
+The CNC xPRO is designed to run the opensource gcode interpreter [GRBL](https://github.com/gnea/grbl/), [ESTLcam](http://estlcam.com/) control software, or can be programmed with [Arduino](http://www.arduino.cc/) or [Atmel studio](https://www.microchip.com/mplab/avr-support/atmel-studio-7).  The xPRO comes pre-flashed with GRBL so all you need to do is wire up your motors! 
 
-From the computer side we have found that CNCjs Desktop  is amazing and packed with great features! (open source / free download). 
+From the computer side we have found that [CNCjs Desktop](https://cnc.js.org/docs/desktop-app/)  is amazing and packed with great features! (open source / free download). 
 
 For designing parts here at Spark Concepts we use the following stacks:
 
 1. For mechanical parts (think gantry plates, mounts, boxes, etc):
-* Fusion 360 (both CAD design and CAM, includes GRBL postprocesser by default) (free for hobbyists)
-* CNCjs (send and monitor the cut file to the xPRO) (free/opensource)
+** [Fusion 360](https://www.autodesk.com/products/fusion-360/overview) (both CAD design and CAM, includes GRBL postprocesser by default) (free for hobbyists)
+** [CNCjs](https://cnc.js.org/docs/desktop-app/) (send and monitor the cut file to the xPRO) (free/opensource)
 
 2. For artwork (think signs, drawings, plaques, awards, etc):
-* Vetric Vcarve or Aspire  depending on design (drawing and CAM, includes GRBL postprocessor) (paid)
-* CNCjs (send and monitor the cut files to the xPRO) (free/opensource) 
+** Vetric [Vcarve](http://www.spark-concepts.com/vetric-vcarve-desktop-cam-software/) or [Aspire](http://www.spark-concepts.com/vetric-aspire-cam-software/)  depending on design (drawing and CAM, includes GRBL postprocessor) (paid)
+** [CNCjs](https://cnc.js.org/docs/desktop-app/) (send and monitor the cut files to the xPRO) (free/opensource) 
