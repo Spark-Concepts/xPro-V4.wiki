@@ -28,7 +28,7 @@ Please come visit / join any or all of the above.
 * [Programming xPRO in Arduino](https://github.com/Spark-Concepts/xPRO/wiki/3.-Updating-GRBL-Firmware#or-use-your-xpro-as-an-arduino)
 
 ### Discussion Topics and Reference Pages
-* [xPRO Data Sheets](https://github.com/Spark-Concepts/xPRO/tree/master/Datasheets)
+* [xPRO Data Sheets](https://github.com/Spark-Concepts/xPro-V4/tree/master/Datasheets)
 * [Hardware and Mechanical](https://github.com/Spark-Concepts/xPRO/wiki/1.-What-is-CNC-xPRO#hardware-and-other-technical-details)
 * [blueBEE Bluetooth](https://github.com/Spark-Concepts/blueBEE/wiki)
 * [G-Code](https://www.cnccookbook.com/cnc-programming-g-code/)
