@@ -2,8 +2,8 @@
 
 # **Hookup Guide**
 ## Typical xPro V4 Configuration:
-<a href="https://github.com/Spark-Concepts/xPRO/blob/master/wiki/xProV3(back).jpg?raw=true
-"><img src="https://github.com/Spark-Concepts/xPRO/blob/master/wiki/xProV3(back).jpg"></a>
+<a href="https://github.com/Spark-Concepts/xPro-V4/blob/master/wiki/xProV4(back).jpg?raw=true
+"><img src="https://github.com/Spark-Concepts/xPro-V4/blob/master/wiki/xProV4(back).jpg"></a>
 
 ***
 ### *Recommended...
