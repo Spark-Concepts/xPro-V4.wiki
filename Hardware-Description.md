@@ -50,13 +50,12 @@ The CNC xPRO is designed to run the opensource gcode interpreter GRBL, ESTLcam c
 
 From the computer side we have found that CNCjs Desktop  is amazing and packed with great features! (open source / free download). 
 
-* For designing parts here at Spark Concepts we use the following stacks:
+For designing parts here at Spark Concepts we use the following stacks:
 
-** For mechanical parts (think gantry plates, mounts, boxes, etc):
+1. For mechanical parts (think gantry plates, mounts, boxes, etc):
+* Fusion 360 (both CAD design and CAM, includes GRBL postprocesser by default) (free for hobbyists)
+* CNCjs (send and monitor the cut file to the xPRO) (free/opensource)
 
-Fusion 360 (both CAD design and CAM, includes GRBL postprocesser by default) (free for hobbyists)
-CNCjs (send and monitor the cut file to the xPRO) (free/opensource)
-For artwork (think signs, drawings, plaques, awards, etc):
-
-Vetric Vcarve or Aspire  depending on design (drawing and CAM, includes GRBL postprocessor) (paid)
-CNCjs (send and monitor the cut files to the xPRO) (free/opensource) 
+2. For artwork (think signs, drawings, plaques, awards, etc):
+* Vetric Vcarve or Aspire  depending on design (drawing and CAM, includes GRBL postprocessor) (paid)
+* CNCjs (send and monitor the cut files to the xPRO) (free/opensource) 
