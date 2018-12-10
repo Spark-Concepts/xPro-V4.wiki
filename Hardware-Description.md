@@ -21,7 +21,7 @@ Introduced with the V4 is our new DriverMinder logic - the V4 constantly monitor
 * Motor driver step and fault LEDs for easier troubleshooting
 * Enhanced silkscreen with more pictures and less labels
 * Compatible with Openbuilds XTension wiring system for even easier setup! 
-* DIP SWITCHES = NO MORE SOLDER JUMPERS - want to change decay mode -> slide the switch, want to clone Z motion instead of Y -> slide the switch 
+* DIP SWITCHES = NO MORE SOLDER JUMPERS - want to change decay mode → slide the switch, want to clone Z motion instead of Y → slide the switch 
 
 ![](https://github.com/Spark-Concepts/xPro-V4/blob/master/wiki/xProV4_Bottom_Views.jpg)
 
