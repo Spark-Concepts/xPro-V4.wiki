@@ -7,14 +7,14 @@ Introduced with the V4 is our new DriverMinder logic - the V4 constantly monitor
 
 * Pause - will initiate a system pause allowing you to safely troubleshoot and potentially save your work-piece
 * Stop - emergency abort, system stop immediately and reboots 
-* Play - continue on as if nothing happened (AKA ignore fault).  . Here are some of the main features of the 3v2 hardware.
+* Play - continue on as if nothing happened (i.e. ignore fault).  
 
 # What's New for the V4
 * Less than 5-minute install with the use of plug and play motors headers, limit switches and power supplies  
 * 4-layer design featuring completely isolated motor and logic power buses
 * All smd parts moved to back of board to protect again debris and short
 * Integrated #4-40 standoff for easy mounting and short protection
-* Three ways to power -  Laptop PSU (2.5x5.5mm plug), a 2 wire power supply, or ATX computer power supply
+* Three ways to power - Laptop PSU (2.5x5.5mm plug), a 2 wire power supply, or ATX computer power supply
 * Selectable spindle output voltage range: 0-5V or 0-10V for full compatibility with spindles, VFDs, Lasers and more 
 * Coolant output is now an open drain (directly sink up to 3A or use to control external relays)
 * Screw terminal hookup for external Step/Dir drivers makes beefing up easy
@@ -24,20 +24,17 @@ Introduced with the V4 is our new DriverMinder logic - the V4 constantly monitor
 * Compatible with Openbuilds XTension wiring system for even easier setup! 
 * DIP SWITCHES = NO MORE SOLDER JUMPERS - want to change decay mode -> slide the switch, want to clone Z motion instead of Y -> slide the switch 
 
-* Fully compatible with [ESTLcam](http://estlcam.com/)
-* Integrated motion control system with embedded microcontroller (Atmel ATmega328) 
-* 4 stepper motor drivers ([TI DRV8825](http://www.ti.com/product/drv8825)) integrated on a single board 
-* Stepper drivers handle 2.5 amps per winding which will handle [NEMA17](http://www.spark-concepts.com/nema-17-stepper-motor/) motors and most [NEMA23s](http://www.spark-concepts.com/nema-23-stepper-motor/)
-* Accepts Gcode from USB port or Wireless* (XBee, WiFly, or [RN42](https://github.com/Spark-Concepts/blueBEE/wiki)), and interprets it locally on the board 
-* 4-axis ready (3-axis control with GRBL version 0.9i - 4th axis may be cloned; XYZ + clone axis)
-* Microstepping up to 1/32 
-* 100% [GRBL version 0.8c+](https://github.com/grbl/grbl) compatible
-* Capable of powering from [ATX PSU](http://en.wikipedia.org/wiki/ATX#Power_supply) or dedicated [12-24V power supply](http://cdn1.bigcommerce.com/server2300/itwgldve/products/108/images/416/Power_supply_12V_30A_11__66927.1405390177.1280.1280.jpg)
-* Extremely robust power management for overvoltage/reverse voltage protection.
-* Emergency Stop to cut all motor power
-* Auxiliary PC fan header (12/24VDC Depending on supply voltage)
-* Quickly connect to [Stepper Motors](https://raw.githubusercontent.com/Spark-Concepts/xPRO/master/wiki/stepper%20hookup.jpg) and [limit switches](http://cdn1.bigcommerce.com/server2300/itwgldve/products/175/images/939/DSC03131__77781.1405390008.1280.1280.JPG) with 3.5mm screw terminals
-* Motor driver output LEDs for easier troubleshooting
+# Specs:
+* Pre-loaded with latest stable version of [GRBL](https://github.com/gnea/grbl/releases)
+* Compatible with [ESTLcam](http://estlcam.com/)
+* Capable of powering from [ATX PSU](http://en.wikipedia.org/wiki/ATX#Power_supply), dedicated [12/24V two wire power supply](https://openbuildspartstore.com/24v-meanwell-power-supply-bundle/), or a [laptop power supply](http://a.co/d/3vbO8BL)
+* Drive 4 motors with [TI DRV8825](http://www.ti.com/product/drv8825) Stepper Drivers - 2.5A (peak) with 1.75A (RMS) with up to 1/32 microstepping
+* 1 Driver capable of cloning X,Y, or Z
+* Hardware support for both USB and Wireless Operation (XBee, WiFly, or Bluelink)*
+* Emergency Stop to cut all motor power (with optional override)
+* 12V and 5V** outputs for powering peripherals (fans, pumps, vacuums)
+* Quickly connect to Stepper Motors and limit switches with [3.5mm screw terminals](https://media.digikey.com/Photos/Wurth%20Electronics%20Photos/691361100004.JPG)
+* Expansion port for coming upgrades (Illuminated button pendant, jog control, and headless sender)
 
 ## Hardware and Other Technical Details
 xPRO version 3.2 (3v2) PRODUCTION boards are reflected in the xPRO hardware specs. 
