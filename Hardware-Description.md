@@ -5,9 +5,24 @@ The CNC xPRO V4 Controller is an all-in-one multi axis CNC controller. It is a s
 
 Introduced with the V4 is our new DriverMinder logic - the V4 constantly monitors the status of each motor driver. Should a fault occur, your selected action will be taken, options are:
 
-** Pause - will initiate a system pause allowing you to safely troubleshoot and potentially save your work-piece
-** Stop - emergency abort, system stop immediately and reboots 
-** Play - continue on as if nothing happened (AKA ignore fault).  . Here are some of the main features of the 3v2 hardware.
+* Pause - will initiate a system pause allowing you to safely troubleshoot and potentially save your work-piece
+* Stop - emergency abort, system stop immediately and reboots 
+* Play - continue on as if nothing happened (AKA ignore fault).  . Here are some of the main features of the 3v2 hardware.
+
+# What's New for the V4
+* Less than 5-minute install with the use of plug and play motors headers, limit switches and power supplies  
+* 4-layer design featuring completely isolated motor and logic power buses
+* All smd parts moved to back of board to protect again debris and short
+* Integrated #4-40 standoff for easy mounting and short protection
+* Three ways to power -  Laptop PSU (2.5x5.5mm plug), a 2 wire power supply, or ATX computer power supply
+* Selectable spindle output voltage range: 0-5V or 0-10V for full compatibility with spindles, VFDs, Lasers and more 
+* Coolant output is now an open drain (directly sink up to 3A or use to control external relays)
+* Screw terminal hookup for external Step/Dir drivers makes beefing up easy
+* Extremely robust power management for overvoltage/reverse voltage protection including replaceable mini blade fuses 
+* Motor driver step and fault LEDs for easier troubleshooting
+* Enhanced silkscreen with more pictures and less labels
+* Compatible with Openbuilds XTension wiring system for even easier setup! 
+* DIP SWITCHES = NO MORE SOLDER JUMPERS - want to change decay mode -> slide the switch, want to clone Z motion instead of Y -> slide the switch 
 
 * Fully compatible with [ESTLcam](http://estlcam.com/)
 * Integrated motion control system with embedded microcontroller (Atmel ATmega328) 
