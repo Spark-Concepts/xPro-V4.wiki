@@ -8,7 +8,7 @@ This wiki is the CNC xPRO V4 user manual and hook-up guide. We (Spark Concepts) 
 The wiki has info for the NEW fourth generation CNC xPRO (100% GRBL compatible & comes pre-loaded with the latest. most stable version of GRBL (version 1.1f)
 ![Version 4.0 of the xPRO board](https://github.com/Spark-Concepts/xPro-V4/blob/master/wiki/xProV4-IsoView.jpg)
 
-For general support about projects and how to setup and use xPRO check out the [Openbuilds Discussions](http://www.openbuilds.com/threads/cnc-xpro-driver.487/). Feel free to post github issues as you see fit, but more people read the forums, so if you are looking for help the forum is probably a better choice. For all other issues contact help@spark-concepts.com
+For general support about projects and how to setup and use xPRO check out the [Openbuilds Discussions](http://www.openbuilds.com/threads/cnc-xpro-driver.487/). Feel free to post github issues as you see fit, but more people read the forums, so if you are looking for help the forum is probably a better choice. For all other issues, contact us at help@spark-concepts.com
 
 Please come visit / join any or all of the above.
 
@@ -20,7 +20,7 @@ Please come visit / join any or all of the above.
 * [Troubleshooting](https://github.com/Spark-Concepts/xPRO/wiki/5.-Troubleshooting)
 
 ### Schematics
-* [xPro V1](https://github.com/Spark-Concepts/xPRO/blob/master/Schematics/V1_CNCxPro_Schematic.pdf?raw=true)
+* [xPro V4](https://github.com/Spark-Concepts/xPRO/blob/master/Schematics/V1_CNCxPro_Schematic.pdf?raw=true)
 * [xPro V2](https://github.com/Spark-Concepts/xPRO/blob/master/Schematics/V2_CNCxPro_Schematic.pdf?raw=true)
 * [xPro V3](https://github.com/Spark-Concepts/xPRO/blob/master/Schematics/3V2_CNCxPro_Schematic.pdf?raw=true)
 
