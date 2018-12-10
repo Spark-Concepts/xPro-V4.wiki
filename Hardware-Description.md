@@ -37,15 +37,26 @@ Introduced with the V4 is our new DriverMinder logic - the V4 constantly monitor
 * Quickly connect to Stepper Motors and limit switches with [3.5mm screw terminals](https://media.digikey.com/Photos/Wurth%20Electronics%20Photos/691361100004.JPG)
 * Expansion port for coming upgrades (Illuminated button pendant, jog control, and headless sender)
 
-## Hardware and Other Technical Details
-xPRO version 3.2 (3v2) PRODUCTION boards are reflected in the xPRO hardware specs. 
+# Use the CNC xPro to drive:
+* 3 Axis CNC Mill With Dual Drive Motors
+* Laser Cutter With XY, and Z motion
+* Plasma Cutter 
+* Pick and Place for SMD components 
+* Or wireless robotics (would love to see this used on a wireless quadruped) 
 
-* Atmel ATmega328 running at 16 Mhz 
-* Pre-installed with [Arduino UNO Bootloader](http://arduino.cc/en/Hacking/Bootloader) and [GRBL version 1.1](https://github.com/grbl/grbl)
-* USB via [FTDI](http://www.ftdichip.com/Products/ICs/FT232R.htm) - (300 baud to 3 Megabaud) 
-* [GPIO](https://github.com/Spark-Concepts/xPRO/blob/master/wiki/xPRO%20pinout.pdf?raw=true) ports provide 3 inputs for limit / homing switches, 3 additional inputs for start/stop, reset and abort plus 3 output ports for spindle speed / direction, coolant or other uses 
-* Easily [update GRBL firmware](https://github.com/Spark-Concepts/xPRO/wiki/Updating-Firmware) or create your own custom programs using the open-source [Arduino IDE](http://arduino.cc/en/main/software) programming environment - all through USB!
+# Software:
 
-## Advanced Technical Details
+The CNC xPRO is designed to run the opensource gcode interpreter GRBL, ESTLcam control software, or can be programmed with Arduino or AVR studio.  The xPRO comes pre-flashed with GRBL so all you need to do is wire up your motors! 
 
-* Includes [ISP programming header (3x2)](http://support.atmel.no/knowledgebase/avrstudiohelp/mergedProjects/JTAGICEmkII/mkII/Images/ISP_connector.gif) - Note: Requires [Atmel AVRISP MKii programmer](http://store.atmel.com/PartDetail.aspx?q=p:10500054#tc:description), [ATMEL-ICE](http://www.atmel.com/tools/atatmel-ice.aspx) or other programmer with [PDI capability](http://en.wikipedia.org/wiki/Atmel_AVR#Programming_interfaces).
+From the computer side we have found that CNCjs Desktop  is amazing and packed with great features! (open source / free download). 
+
+* For designing parts here at Spark Concepts we use the following stacks:
+
+** For mechanical parts (think gantry plates, mounts, boxes, etc):
+
+Fusion 360 (both CAD design and CAM, includes GRBL postprocesser by default) (free for hobbyists)
+CNCjs (send and monitor the cut file to the xPRO) (free/opensource)
+For artwork (think signs, drawings, plaques, awards, etc):
+
+Vetric Vcarve or Aspire  depending on design (drawing and CAM, includes GRBL postprocessor) (paid)
+CNCjs (send and monitor the cut files to the xPRO) (free/opensource) 
