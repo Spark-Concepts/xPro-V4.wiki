@@ -1,4 +1,4 @@
-<a href="https://github.com/Spark-Concepts/xPro-V4/blob/master/wiki/xProV4_Top_Bottom_Views-3.jpg"><img src="https://raw.githubusercontent.com/Spark-Concepts/xPRO/master/wiki/xProV3_HighRes.jpg?c=2"></a>
+<a href="https://github.com/Spark-Concepts/xPro-V4/blob/master/wiki/xProV4_Top_Bottom_Views-3.jpg"><img src="https://github.com/Spark-Concepts/xPro-V4/blob/master/wiki/xProV4_Top_Bottom_Views-3.jpg?c=2"></a>
 
 The CNC xPRO V3 Controller is an all-in-one multi axis CNC controller.  It is a specifically designed for CNC applications and pre-loaded with the latest stable version of GRBL.   The CNC xPRO is equipped with 4 DRV8825 motor drivers; allowing for dual motor configurations on the X,Y, or Z axis.  The CNC xPRO is printed on 2oz copper to handle heavy current and improve thermal management of the motor drivers. Here are some of the main features of the 3v2 hardware.
 
