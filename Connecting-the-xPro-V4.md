@@ -6,27 +6,6 @@
 "><img src="https://github.com/Spark-Concepts/xPro-V4/blob/master/wiki/xProV4(back).jpg"></a>
 
 ***
-### *Recommended...
-V1 and V2 ONLY when using a non-ATX PSU, Over-Volt and Over-Current protection is recommended.  For ALL xPro versions: before connecting your xPro for the first time, use a multi-meter to measure power supply voltage and adjust to at or below 24VDC (if you can), some go quite a bit higher than the 24V they're labeled  
-![](http://www.switchpoweradapter.com/wp-content/uploads/2011/02/24V-15A-power-supply-1.jpg)
-
-It is recommend that a 15A fast blow or 10A slow blow fuse is used. A TVS zener diode is also recommended *for V1 and V2 ONLY - V3 includes a built in TVS diode* (see wiring diagram below for V1/V2 recommendation - note: TVS Diode polarity [Cathode to "+VDC", Anode to "GND"). Unlike ATX power supplies, most non-ATX PSU's are not filtered to produce clean/stable power under varying load.  With non-ATX PSU's, the addition of a TVS diode will aid in suppressing and preventing potential damage due to PSU instability when initially powered ON and/or due to transient back-emf produced as steppers ramp up/decelerate.  
-
-![](https://github.com/Spark-Concepts/xPRO/blob/master/wiki/Diode.JPG?raw=true)
-
-*Here are some suggested part numbers and links to set this up:
-
-1. [(TVS DIODE)](http://www.digikey.com/product-detail/en/SA24A/SA24ACT-ND/2770385) part number: SA24A
-2. [(FUSE HOLDER)](http://www.digikey.com/product-detail/en/01530002H/F068-ND/183337) part number: 01530002H
-3. [(FUSE)](http://www.digikey.com/product-detail/en/0297015.WXNV/F992-ND/146594) part number: 0297015.WXNV
-
-<a href="https://github.com/Spark-Concepts/xPRO/blob/master/wiki/xPRO_OV-OC.pdf?raw=true
-"><img src="https://github.com/Spark-Concepts/xPRO/blob/master/wiki/xPro_OV-OC.JPG"></a>
-
-![](https://github.com/Spark-Concepts/xPRO/blob/master/wiki/burnt_LDOsm.JPG?raw=true)
-*damaged due to over-voltage (faulty PSU)
- 
-***
 ## Alternate xPro Configuration:
 <a href="https://github.com/Spark-Concepts/xPRO/blob/master/Drawings/Grbl_Hookup_ATX.pdf?raw=true"><img src="https://github.com/Spark-Concepts/xPRO/blob/master/wiki/Grbl_Hookup%20ATX.jpg"></a> 
 
