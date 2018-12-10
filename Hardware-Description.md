@@ -53,9 +53,9 @@ From the computer side we have found that [CNCjs Desktop](https://cnc.js.org/doc
 For designing parts here at Spark Concepts we use the following stacks:
 
 1. For mechanical parts (think gantry plates, mounts, boxes, etc):
-** [Fusion 360](https://www.autodesk.com/products/fusion-360/overview) (both CAD design and CAM, includes GRBL postprocesser by default) (free for hobbyists)
-** [CNCjs](https://cnc.js.org/docs/desktop-app/) (send and monitor the cut file to the xPRO) (free/opensource)
+* [Fusion 360](https://www.autodesk.com/products/fusion-360/overview) (both CAD design and CAM, includes GRBL postprocesser by default) (free for hobbyists)
+* [CNCjs](https://cnc.js.org/docs/desktop-app/) (send and monitor the cut file to the xPRO) (free/opensource)
 
 2. For artwork (think signs, drawings, plaques, awards, etc):
-** Vetric [Vcarve](http://www.spark-concepts.com/vetric-vcarve-desktop-cam-software/) or [Aspire](http://www.spark-concepts.com/vetric-aspire-cam-software/)  depending on design (drawing and CAM, includes GRBL postprocessor) (paid)
-** [CNCjs](https://cnc.js.org/docs/desktop-app/) (send and monitor the cut files to the xPRO) (free/opensource) 
+* Vetric [Vcarve](http://www.spark-concepts.com/vetric-vcarve-desktop-cam-software/) or [Aspire](http://www.spark-concepts.com/vetric-aspire-cam-software/)  depending on design (drawing and CAM, includes GRBL postprocessor) (paid)
+* [CNCjs](https://cnc.js.org/docs/desktop-app/) (send and monitor the cut files to the xPRO) (free/opensource) 
